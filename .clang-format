@@ -1,0 +1,9 @@
+BasedOnStyle: LLVM
+Language: Cpp             # Enforce C
+IndentWidth: 4            # 4-space indentation
+ColumnLimit: 0            # No line wrapping
+BreakBeforeBraces: Attach # Braces on same line (K&R style)
+PointerAlignment: Left    # Left-aligned pointers (int* x)
+IndentPPDirectives: AfterHash # Preprocessor indentation
+SortIncludes: Never       # Disable include sorting
+IncludeBlocks: Preserve   # Prevents merging includes

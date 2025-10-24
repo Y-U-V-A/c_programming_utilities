@@ -1,0 +1,9 @@
+-> REMOVE ALL WARNINGS
+-> CLEAN CODE
+-> TEST RUN ON WSL
+-> fix FREELIST (alignment)
+-> impl buddy allocator
+-> impl stack allocator
+-> impl pool allocator
+-> impl slab allocator
+-> impl grabage collector
